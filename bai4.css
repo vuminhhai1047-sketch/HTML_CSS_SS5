@@ -1,0 +1,38 @@
+#use1 {
+    padding:2px 2px;
+    border-color: #F5F5F5;
+    background-color: #F5F5F5;
+    color: red;
+}
+
+#hihi {
+    text-align: center;
+    padding: 10px 100px;
+    border: 3px solid #208922;
+}
+
+.use2 {
+    background-color: #E5E9ED;
+}
+
+.use3 {
+    background-color: #FFFFFF;
+    margin-left: 35px;
+    width: 1400px;
+}
+
+#cen {
+    padding-left: 15px;
+}
+
+#cen1 {
+    padding-left: 30px;
+}
+
+#cen2 {
+    padding-left: 30px;
+}
+
+#cen3 {
+    padding-left: 15px;
+}

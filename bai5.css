@@ -1,0 +1,33 @@
+thead {
+    background-color: blue;
+    color:aliceblue;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.h {
+    background-color: beige;
+}
+
+tbody #hai1 {
+    background-color: green;
+    color: white;
+}
+
+tbody #hai2 {
+    background-color: yellow;
+    color:black;
+}
+
+tbody #hai3 {
+    background-color: red;
+    color:white;
+}
+
+table {
+    margin: 0 auto;
+}
+

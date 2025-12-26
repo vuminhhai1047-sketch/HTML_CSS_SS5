@@ -1,0 +1,46 @@
+h1 {
+    margin:0;
+    border-top: 2px solid black;
+    background-color:limegreen;
+    color:white;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+}
+
+.hai2 {
+    background-color: darkgoldenrod;
+    text-align: center;
+}
+
+.hai2 button {
+    border:none;
+    padding:10px;
+    margin-right: 15px;
+    cursor:16px;
+    font-size:16px;
+    background:none;
+    color:white;
+}
+
+.hai3 {
+    background-color: antiquewhite;
+    padding: 15px;
+}
+
+.hai4 {
+    background-color:black;
+    text-align: center;
+    color:white;
+    padding: 10px 0;
+}
+
+.haii {
+    color:blue
+}
+
+h2 , p {
+    margin: 0;
+}

@@ -1,0 +1,86 @@
+.total {
+    background-color:rgb(245, 245, 232);
+    padding-left: 70px;
+    margin-top: 50px;
+    padding: 40px 40px;
+    border-radius:15px;
+}
+
+.private1 {
+    background-color: aquamarine;
+    padding:10px 20px 10px;
+    border-radius:15px;
+    display: flex;
+    align-items: center;
+}
+
+.private2 {
+    background-color: aquamarine;
+    padding:10px 20px 10px;
+    margin-top:15px;
+    border-radius:15px;
+    display: flex;
+    align-items: center;
+}
+
+.private3 {
+    background-color: aquamarine;
+    padding:10px 20px 10px;
+    margin-top:15px;
+    border-radius:15px;
+    display: flex;
+    align-items: center;
+}
+
+.private4 {
+    background-color: aquamarine;
+    padding:10px 20px 10px;
+    margin-top:15px;
+    border-radius:15px;
+    display: flex;
+    align-items: center;
+}
+
+.title {
+    padding: 30px;
+}
+
+
+.private1:hover {
+
+    background-color: gold;
+}
+
+.private2:hover {
+    background-color: gold;
+}
+
+.private3:hover {
+    background-color: gold;
+}
+
+.private4:hover {
+    background-color: gold;
+}
+
+.pictures {
+    border-radius:10px;
+    width: 80px;
+    height: 80px;
+}
+
+.private1:visited {
+    background-color:rgb(255, 0, 0);
+}
+
+.private2:visited {
+    background-color: rgb(255, 0, 0);
+}
+
+.private3:visited {
+    background-color: rgb(255, 0, 0);
+}
+
+.private4:visited {
+    background-color: rgb(255, 0, 0);
+}
